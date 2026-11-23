@@ -6,10 +6,18 @@ This is the course material of the "First Steps with Python in Life Science"
 three-day course of
 [SIB-training](https://www.sib.swiss/training/who-can-benefit).
 
-The course is addressed to **beginners** wanting to become familiar with the
-Python syntax, environment, and the most common commands.
+The course is aimed at **beginners** who want to become familiar with the
+Python syntax, environment, and the most common commands. It progresses from
+simple concepts (variables, functions) to the core concepts needed to write
+and understand Python code. Please note that people who are already proficient
+in programming might find this course to be on the slow side.
 
-This course material provides an introduction to [python](https://www.python.org)
+While LLMs have become very skilled at writing code, they produce the best
+results when correctly piloted by a human. Learning the basics of Python gives
+you the foundation to guide AI tools, understand what they are building, and
+create custom solutions to fit your exact needs.
+
+The course material provides an introduction to [python](https://www.python.org)
 and [jupyter notebooks](https://www.jupyter.org), a web based notebook system
 for creating and sharing computational documents in an interactive manner.
 
@@ -209,5 +217,6 @@ section of the course webpage.
 
 If you use/reuse this material, please cite as:
 
-Robin, E., Duchemin, W., & Topalov, O. (2026, September 28). Course material First steps with Python in Life Sciences. Zenodo. [DOI:10.5281/zenodo.23006253](https://doi.org/10.5281/zenodo.23006253)
-
+Duchemin W., Engler R., and Topalov O. (2026, September 28). Course material
+First steps with Python in Life Sciences. Zenodo.
+[DOI:10.5281/zenodo.23006253](https://doi.org/10.5281/zenodo.23006253)
